@@ -1,0 +1,1277 @@
+{
+ "descr": {
+  "active": 848,
+  "ours": 185,
+  "ours_primary": 138,
+  "ours_in_window": 147,
+  "ours_earlier_dated": 38,
+  "window_all": 194,
+  "window_days": 8,
+  "window_rate": 24.25,
+  "first7": 192,
+  "first8": 199,
+  "cum_20nov": 564,
+  "cum_4dec": 654,
+  "quiet_18oct_14nov": 38,
+  "quiet_rate": 1.3571428571428572,
+  "pre_21nov_4dec": 90,
+  "pre_rate": 6.428571428571429,
+  "busiest7": [
+   {
+    "start": "2026-09-21",
+    "n": 192
+   }
+  ],
+  "last7": 177,
+  "dispersion_daily": 21.23596271879973,
+  "candidates_ours": 87
+ },
+ "H1": {
+  "fit to 14 Nov, predict 15 Nov-12 Dec": {
+   "Goel-Okumoto": {
+    "a": 450.29067657522774,
+    "b": 0.08079903977207599,
+    "aic": -1461.5326895582657,
+    "finite": true,
+    "at_edge": false,
+    "total_at_fit": 445.0,
+    "asymptote": 450.29067657522774,
+    "remaining_forecast": 5.290676575227735,
+    "predicted": 4.739900516209789,
+    "pi95": [
+     0.28670077921432924,
+     9.193100253205248
+    ],
+    "dispersion": 1.089088018545488,
+    "actual": 403.0,
+    "ratio": 85.0228815186726
+   },
+   "Delayed S-shaped": {
+    "a": 445.40973633708427,
+    "b": 0.16956164349931202,
+    "aic": -1226.9895827083374,
+    "finite": true,
+    "at_edge": false,
+    "total_at_fit": 445.0,
+    "asymptote": 445.40973633708427,
+    "remaining_forecast": 0.4097363370842686,
+    "predicted": 0.4045497315639121,
+    "pi95": [
+     0,
+     4.198916333845262
+    ],
+    "dispersion": 9.263914070790843,
+    "actual": 403.0,
+    "ratio": 996.169243376034
+   },
+   "Musa-Okumoto": {
+    "a": 127.66491715835738,
+    "b": 0.575361113166837,
+    "aic": -1441.7971153706258,
+    "finite": false,
+    "at_edge": false,
+    "total_at_fit": 445.0,
+    "asymptote": null,
+    "remaining_forecast": null,
+    "predicted": 51.20891792753048,
+    "pi95": [
+     7.131005574435868,
+     95.28683028062508
+    ],
+    "dispersion": 9.876073018542174,
+    "actual": 403.0,
+    "ratio": 7.869723015243459
+   },
+   "Power law": {
+    "a": 83.37092076923265,
+    "b": 0.41792749143125774,
+    "aic": -1372.8272790243423,
+    "finite": false,
+    "at_edge": false,
+    "total_at_fit": 445.0,
+    "asymptote": null,
+    "remaining_forecast": null,
+    "predicted": 83.50620551088466,
+    "pi95": [
+     9.88874993607672,
+     157.1236610856926
+    ],
+    "dispersion": 16.89393088882478,
+    "actual": 403.0,
+    "ratio": 4.825988649998841
+   }
+  },
+  "fit to 4 Dec, predict 5-12 Dec": {
+   "Goel-Okumoto": {
+    "a": 825.8747855123044,
+    "b": 0.020929026001983122,
+    "aic": -1647.1228529876212,
+    "finite": true,
+    "at_edge": false,
+    "total_at_fit": 654.0,
+    "asymptote": 825.8747855123044,
+    "remaining_forecast": 171.87478551230436,
+    "predicted": 26.49725572732127,
+    "pi95": [
+     0,
+     84.40442899284172
+    ],
+    "dispersion": 32.94213107605742,
+    "actual": 194.0,
+    "ratio": 7.321512914258776
+   },
+   "Delayed S-shaped": {
+    "a": 686.428917385094,
+    "b": 0.06416606938275277,
+    "aic": -1043.2558087652128,
+    "finite": true,
+    "at_edge": false,
+    "total_at_fit": 654.0,
+    "asymptote": 686.428917385094,
+    "remaining_forecast": 32.428917385093996,
+    "predicted": 11.306120909775393,
+    "pi95": [
+     0,
+     74.7483158171997
+    ],
+    "dispersion": 92.6681795342591,
+    "actual": 194.0,
+    "ratio": 17.158847101331236
+   },
+   "Musa-Okumoto": {
+    "a": 252.8540464876244,
+    "b": 0.1637710891472174,
+    "aic": -1756.6811825328818,
+    "finite": false,
+    "at_edge": false,
+    "total_at_fit": 654.0,
+    "asymptote": null,
+    "remaining_forecast": null,
+    "predicted": 23.785888709380202,
+    "pi95": [
+     0,
+     73.92786012220338
+    ],
+    "dispersion": 27.51511198032498,
+    "actual": 194.0,
+    "ratio": 8.156096346465043
+   },
+   "Power law": {
+    "a": 63.58310178751034,
+    "b": 0.5398415815603069,
+    "aic": -1803.2184691192156,
+    "finite": false,
+    "at_edge": false,
+    "total_at_fit": 654.0,
+    "asymptote": null,
+    "remaining_forecast": null,
+    "predicted": 36.780171548413655,
+    "pi95": [
+     0,
+     90.59064723333356
+    ],
+    "dispersion": 20.49310518772359,
+    "actual": 194.0,
+    "ratio": 5.2745811624243855
+   }
+  },
+  "rolling_go": [
+   {
+    "day": 10,
+    "date": "2026-09-30",
+    "total": 249.0,
+    "asymptote": 348.8163311637224,
+    "at_edge": false
+   },
+   {
+    "day": 11,
+    "date": "2026-10-01",
+    "total": 268.0,
+    "asymptote": 387.6219857959423,
+    "at_edge": false
+   },
+   {
+    "day": 12,
+    "date": "2026-10-02",
+    "total": 272.0,
+    "asymptote": 349.5616436901146,
+    "at_edge": false
+   },
+   {
+    "day": 13,
+    "date": "2026-10-03",
+    "total": 293.0,
+    "asymptote": 401.23452429132334,
+    "at_edge": false
+   },
+   {
+    "day": 14,
+    "date": "2026-10-04",
+    "total": 303.0,
+    "asymptote": 399.50984192485726,
+    "at_edge": false
+   },
+   {
+    "day": 15,
+    "date": "2026-10-05",
+    "total": 322.0,
+    "asymptote": 444.7915405235367,
+    "at_edge": false
+   },
+   {
+    "day": 16,
+    "date": "2026-10-06",
+    "total": 359.0,
+    "asymptote": 642.8226578368794,
+    "at_edge": false
+   },
+   {
+    "day": 17,
+    "date": "2026-10-07",
+    "total": 359.0,
+    "asymptote": 528.1128047786403,
+    "at_edge": false
+   },
+   {
+    "day": 18,
+    "date": "2026-10-08",
+    "total": 361.0,
+    "asymptote": 480.6393969969053,
+    "at_edge": false
+   },
+   {
+    "day": 19,
+    "date": "2026-10-09",
+    "total": 366.0,
+    "asymptote": 464.3001858086738,
+    "at_edge": false
+   },
+   {
+    "day": 20,
+    "date": "2026-10-10",
+    "total": 366.0,
+    "asymptote": 437.5194815326351,
+    "at_edge": false
+   },
+   {
+    "day": 21,
+    "date": "2026-10-11",
+    "total": 366.0,
+    "asymptote": 419.77281583218837,
+    "at_edge": false
+   },
+   {
+    "day": 22,
+    "date": "2026-10-12",
+    "total": 368.0,
+    "asymptote": 412.22984311005996,
+    "at_edge": false
+   },
+   {
+    "day": 23,
+    "date": "2026-10-13",
+    "total": 373.0,
+    "asymptote": 413.93520985476863,
+    "at_edge": false
+   },
+   {
+    "day": 24,
+    "date": "2026-10-14",
+    "total": 373.0,
+    "asymptote": 405.45638315722533,
+    "at_edge": false
+   },
+   {
+    "day": 25,
+    "date": "2026-10-15",
+    "total": 375.0,
+    "asymptote": 402.98020316327035,
+    "at_edge": false
+   },
+   {
+    "day": 26,
+    "date": "2026-10-16",
+    "total": 375.0,
+    "asymptote": 397.70584769785825,
+    "at_edge": false
+   },
+   {
+    "day": 27,
+    "date": "2026-10-17",
+    "total": 407.0,
+    "asymptote": 460.7787986046852,
+    "at_edge": false
+   },
+   {
+    "day": 28,
+    "date": "2026-10-18",
+    "total": 407.0,
+    "asymptote": 450.93216098402826,
+    "at_edge": false
+   },
+   {
+    "day": 29,
+    "date": "2026-10-19",
+    "total": 409.0,
+    "asymptote": 447.60423439989705,
+    "at_edge": false
+   },
+   {
+    "day": 30,
+    "date": "2026-10-20",
+    "total": 413.0,
+    "asymptote": 449.4477859571238,
+    "at_edge": false
+   },
+   {
+    "day": 31,
+    "date": "2026-10-21",
+    "total": 415.0,
+    "asymptote": 447.55963299112324,
+    "at_edge": false
+   },
+   {
+    "day": 32,
+    "date": "2026-10-22",
+    "total": 416.0,
+    "asymptote": 444.38785837585294,
+    "at_edge": false
+   },
+   {
+    "day": 33,
+    "date": "2026-10-23",
+    "total": 416.0,
+    "asymptote": 440.1085117385289,
+    "at_edge": false
+   },
+   {
+    "day": 34,
+    "date": "2026-10-24",
+    "total": 418.0,
+    "asymptote": 440.05389853958803,
+    "at_edge": false
+   },
+   {
+    "day": 35,
+    "date": "2026-10-25",
+    "total": 418.0,
+    "asymptote": 436.92358852007214,
+    "at_edge": false
+   },
+   {
+    "day": 36,
+    "date": "2026-10-26",
+    "total": 419.0,
+    "asymptote": 435.91459710145324,
+    "at_edge": false
+   },
+   {
+    "day": 37,
+    "date": "2026-10-27",
+    "total": 419.0,
+    "asymptote": 433.6350847189528,
+    "at_edge": false
+   },
+   {
+    "day": 38,
+    "date": "2026-10-28",
+    "total": 420.0,
+    "asymptote": 433.21043610993144,
+    "at_edge": false
+   },
+   {
+    "day": 39,
+    "date": "2026-10-29",
+    "total": 420.0,
+    "asymptote": 431.50794232249916,
+    "at_edge": false
+   },
+   {
+    "day": 40,
+    "date": "2026-10-30",
+    "total": 421.0,
+    "asymptote": 431.4775617501308,
+    "at_edge": false
+   },
+   {
+    "day": 41,
+    "date": "2026-10-31",
+    "total": 425.0,
+    "asymptote": 435.835688136493,
+    "at_edge": false
+   },
+   {
+    "day": 42,
+    "date": "2026-11-01",
+    "total": 430.0,
+    "asymptote": 441.66559948842524,
+    "at_edge": false
+   },
+   {
+    "day": 43,
+    "date": "2026-11-02",
+    "total": 433.0,
+    "asymptote": 444.59713392968547,
+    "at_edge": false
+   },
+   {
+    "day": 44,
+    "date": "2026-11-03",
+    "total": 433.0,
+    "asymptote": 443.2573057928938,
+    "at_edge": false
+   },
+   {
+    "day": 45,
+    "date": "2026-11-04",
+    "total": 433.0,
+    "asymptote": 442.0914648096295,
+    "at_edge": false
+   },
+   {
+    "day": 46,
+    "date": "2026-11-05",
+    "total": 434.0,
+    "asymptote": 442.42872915260546,
+    "at_edge": false
+   },
+   {
+    "day": 47,
+    "date": "2026-11-06",
+    "total": 434.0,
+    "asymptote": 441.5005088728127,
+    "at_edge": false
+   },
+   {
+    "day": 48,
+    "date": "2026-11-07",
+    "total": 434.0,
+    "asymptote": 440.685499998752,
+    "at_edge": false
+   },
+   {
+    "day": 49,
+    "date": "2026-11-08",
+    "total": 435.0,
+    "asymptote": 441.2543203203632,
+    "at_edge": false
+   },
+   {
+    "day": 50,
+    "date": "2026-11-09",
+    "total": 439.0,
+    "asymptote": 445.73897673870846,
+    "at_edge": false
+   },
+   {
+    "day": 51,
+    "date": "2026-11-10",
+    "total": 439.0,
+    "asymptote": 445.0428730935851,
+    "at_edge": false
+   },
+   {
+    "day": 52,
+    "date": "2026-11-11",
+    "total": 441.0,
+    "asymptote": 446.9655267787157,
+    "at_edge": false
+   },
+   {
+    "day": 53,
+    "date": "2026-11-12",
+    "total": 443.0,
+    "asymptote": 448.9006029789852,
+    "at_edge": false
+   },
+   {
+    "day": 54,
+    "date": "2026-11-13",
+    "total": 443.0,
+    "asymptote": 448.3180323265449,
+    "at_edge": false
+   },
+   {
+    "day": 55,
+    "date": "2026-11-14",
+    "total": 445.0,
+    "asymptote": 450.29067657522774,
+    "at_edge": false
+   },
+   {
+    "day": 56,
+    "date": "2026-11-15",
+    "total": 483.0,
+    "asymptote": 503.8695691858807,
+    "at_edge": false
+   },
+   {
+    "day": 57,
+    "date": "2026-11-16",
+    "total": 508.0,
+    "asymptote": 546.9412905918683,
+    "at_edge": false
+   },
+   {
+    "day": 58,
+    "date": "2026-11-17",
+    "total": 528.0,
+    "asymptote": 586.4085412415773,
+    "at_edge": false
+   },
+   {
+    "day": 59,
+    "date": "2026-11-18",
+    "total": 528.0,
+    "asymptote": 581.1811304362707,
+    "at_edge": false
+   },
+   {
+    "day": 60,
+    "date": "2026-11-19",
+    "total": 559.0,
+    "asymptote": 656.3458811045905,
+    "at_edge": false
+   },
+   {
+    "day": 61,
+    "date": "2026-11-20",
+    "total": 564.0,
+    "asymptote": 662.2280812982928,
+    "at_edge": false
+   },
+   {
+    "day": 62,
+    "date": "2026-11-21",
+    "total": 564.0,
+    "asymptote": 653.3659783777921,
+    "at_edge": false
+   },
+   {
+    "day": 63,
+    "date": "2026-11-22",
+    "total": 567.0,
+    "asymptote": 653.8681616411485,
+    "at_edge": false
+   },
+   {
+    "day": 64,
+    "date": "2026-11-23",
+    "total": 579.0,
+    "asymptote": 680.8350800119175,
+    "at_edge": false
+   },
+   {
+    "day": 65,
+    "date": "2026-11-24",
+    "total": 579.0,
+    "asymptote": 672.0395859242583,
+    "at_edge": false
+   },
+   {
+    "day": 66,
+    "date": "2026-11-25",
+    "total": 579.0,
+    "asymptote": 664.2276045355222,
+    "at_edge": false
+   },
+   {
+    "day": 67,
+    "date": "2026-11-26",
+    "total": 580.0,
+    "asymptote": 659.9056907586036,
+    "at_edge": false
+   },
+   {
+    "day": 68,
+    "date": "2026-11-27",
+    "total": 580.0,
+    "asymptote": 653.5181285399226,
+    "at_edge": false
+   },
+   {
+    "day": 69,
+    "date": "2026-11-28",
+    "total": 607.0,
+    "asymptote": 723.792844980693,
+    "at_edge": false
+   },
+   {
+    "day": 70,
+    "date": "2026-11-29",
+    "total": 607.0,
+    "asymptote": 714.255275022953,
+    "at_edge": false
+   },
+   {
+    "day": 71,
+    "date": "2026-11-30",
+    "total": 609.0,
+    "asymptote": 711.6533097990946,
+    "at_edge": false
+   },
+   {
+    "day": 72,
+    "date": "2026-12-01",
+    "total": 609.0,
+    "asymptote": 703.668044667893,
+    "at_edge": false
+   },
+   {
+    "day": 73,
+    "date": "2026-12-02",
+    "total": 612.0,
+    "asymptote": 704.7864382755022,
+    "at_edge": false
+   },
+   {
+    "day": 74,
+    "date": "2026-12-03",
+    "total": 644.0,
+    "asymptote": 800.2810182837113,
+    "at_edge": false
+   },
+   {
+    "day": 75,
+    "date": "2026-12-04",
+    "total": 654.0,
+    "asymptote": 825.8747855123044,
+    "at_edge": false
+   },
+   {
+    "day": 76,
+    "date": "2026-12-05",
+    "total": 671.0,
+    "asymptote": 883.755374124757,
+    "at_edge": false
+   },
+   {
+    "day": 77,
+    "date": "2026-12-06",
+    "total": 729.0,
+    "asymptote": 1261.0115211022803,
+    "at_edge": false
+   },
+   {
+    "day": 78,
+    "date": "2026-12-07",
+    "total": 754.0,
+    "asymptote": 1501.9408668790763,
+    "at_edge": false
+   },
+   {
+    "day": 79,
+    "date": "2026-12-08",
+    "total": 756.0,
+    "asymptote": 1435.3697736188337,
+    "at_edge": false
+   },
+   {
+    "day": 80,
+    "date": "2026-12-09",
+    "total": 763.0,
+    "asymptote": 1443.368072636655,
+    "at_edge": false
+   },
+   {
+    "day": 81,
+    "date": "2026-12-10",
+    "total": 763.0,
+    "asymptote": 1364.6251216175294,
+    "at_edge": false
+   },
+   {
+    "day": 82,
+    "date": "2026-12-11",
+    "total": 793.0,
+    "asymptote": 1716.3744373111851,
+    "at_edge": false
+   },
+   {
+    "day": 83,
+    "date": "2026-12-12",
+    "total": 848.0,
+    "asymptote": 3800.7177895475065,
+    "at_edge": false
+   }
+  ]
+ },
+ "H2": {
+  "groups": [
+   {
+    "group": "Saarinen",
+    "n": 279,
+    "busiest7": 108,
+    "share": 0.3870967741935484,
+    "start": "2026-09-21",
+    "first": "2026-09-21",
+    "last": "2026-12-12"
+   },
+   {
+    "group": "Other",
+    "n": 153,
+    "busiest7": 71,
+    "share": 0.46405228758169936,
+    "start": "2026-09-22",
+    "first": "2026-09-21",
+    "last": "2026-12-12"
+   },
+   {
+    "group": "Das",
+    "n": 138,
+    "busiest7": 127,
+    "share": 0.9202898550724637,
+    "start": "2026-12-06",
+    "first": "2026-12-05",
+    "last": "2026-12-12"
+   },
+   {
+    "group": "LK-Hunter",
+    "n": 85,
+    "busiest7": 43,
+    "share": 0.5058823529411764,
+    "start": "2026-11-16",
+    "first": "2026-10-05",
+    "last": "2026-12-07"
+   },
+   {
+    "group": "Xiong-Wang",
+    "n": 59,
+    "busiest7": 53,
+    "share": 0.8983050847457628,
+    "start": "2026-09-29",
+    "first": "2026-09-27",
+    "last": "2026-12-12"
+   },
+   {
+    "group": "Kr0emer-Peng",
+    "n": 41,
+    "busiest7": 35,
+    "share": 0.8536585365853658,
+    "start": "2026-12-03",
+    "first": "2026-10-19",
+    "last": "2026-12-11"
+   },
+   {
+    "group": "Sun",
+    "n": 21,
+    "busiest7": 19,
+    "share": 0.9047619047619048,
+    "start": "2026-09-28",
+    "first": "2026-09-28",
+    "last": "2026-12-03"
+   },
+   {
+    "group": "Feussner",
+    "n": 20,
+    "busiest7": 14,
+    "share": 0.7,
+    "start": "2026-09-25",
+    "first": "2026-09-25",
+    "last": "2026-10-17"
+   },
+   {
+    "group": "MechCrypto",
+    "n": 19,
+    "busiest7": 19,
+    "share": 1.0,
+    "start": "2026-11-28",
+    "first": "2026-11-28",
+    "last": "2026-11-28"
+   },
+   {
+    "group": "ShanghaiAI",
+    "n": 18,
+    "busiest7": 6,
+    "share": 0.3333333333333333,
+    "start": "2026-11-09",
+    "first": "2026-11-08",
+    "last": "2026-12-12"
+   },
+   {
+    "group": "PQC-X",
+    "n": 13,
+    "busiest7": 12,
+    "share": 0.9230769230769231,
+    "start": "2026-12-03",
+    "first": "2026-09-24",
+    "last": "2026-12-04"
+   },
+   {
+    "group": "CryptVerify",
+    "n": 2,
+    "busiest7": 1,
+    "share": 0.5,
+    "start": "2026-11-19",
+    "first": "2026-11-19",
+    "last": "2026-12-12"
+   }
+  ],
+  "named_total": 695,
+  "named_in_own_busiest7": 437,
+  "share": 0.6287769784172662,
+  "weeks": [
+   {
+    "week": 1,
+    "start": "2026-09-21",
+    "n": 192,
+    "top": "Saarinen",
+    "top_share": 0.5625,
+    "by": {
+     "Saarinen": 108,
+     "Other": 70,
+     "Xiong-Wang": 5,
+     "Feussner": 8,
+     "PQC-X": 1
+    }
+   },
+   {
+    "week": 2,
+    "start": "2026-09-28",
+    "n": 111,
+    "top": "Xiong-Wang",
+    "top_share": 0.32432432432432434,
+    "by": {
+     "Other": 27,
+     "Sun": 19,
+     "Saarinen": 18,
+     "Xiong-Wang": 36,
+     "Feussner": 11
+    }
+   },
+   {
+    "week": 3,
+    "start": "2026-10-05",
+    "n": 63,
+    "top": "LK-Hunter",
+    "top_share": 0.3333333333333333,
+    "by": {
+     "Saarinen": 19,
+     "Other": 5,
+     "LK-Hunter": 21,
+     "Xiong-Wang": 17,
+     "Sun": 1
+    }
+   },
+   {
+    "week": 4,
+    "start": "2026-10-12",
+    "n": 41,
+    "top": "Saarinen",
+    "top_share": 0.7560975609756098,
+    "by": {
+     "Saarinen": 31,
+     "Other": 7,
+     "Feussner": 1,
+     "LK-Hunter": 2
+    }
+   },
+   {
+    "week": 5,
+    "start": "2026-10-19",
+    "n": 11,
+    "top": "Other",
+    "top_share": 0.9090909090909091,
+    "by": {
+     "Other": 10,
+     "Kr0emer-Peng": 1
+    }
+   },
+   {
+    "week": 6,
+    "start": "2026-10-26",
+    "n": 12,
+    "top": "Other",
+    "top_share": 0.6666666666666666,
+    "by": {
+     "Other": 8,
+     "Saarinen": 4
+    }
+   },
+   {
+    "week": 7,
+    "start": "2026-11-02",
+    "n": 5,
+    "top": "Other",
+    "top_share": 0.8,
+    "by": {
+     "Other": 4,
+     "ShanghaiAI": 1
+    }
+   },
+   {
+    "week": 8,
+    "start": "2026-11-09",
+    "n": 48,
+    "top": "Saarinen",
+    "top_share": 0.7291666666666666,
+    "by": {
+     "Kr0emer-Peng": 3,
+     "Saarinen": 35,
+     "Other": 4,
+     "ShanghaiAI": 6
+    }
+   },
+   {
+    "week": 9,
+    "start": "2026-11-16",
+    "n": 84,
+    "top": "LK-Hunter",
+    "top_share": 0.5119047619047619,
+    "by": {
+     "Saarinen": 29,
+     "LK-Hunter": 43,
+     "Other": 7,
+     "CryptVerify": 1,
+     "ShanghaiAI": 4
+    }
+   },
+   {
+    "week": 10,
+    "start": "2026-11-23",
+    "n": 40,
+    "top": "MechCrypto",
+    "top_share": 0.475,
+    "by": {
+     "Saarinen": 10,
+     "MechCrypto": 19,
+     "Other": 4,
+     "LK-Hunter": 6,
+     "ShanghaiAI": 1
+    }
+   },
+   {
+    "week": 11,
+    "start": "2026-11-30",
+    "n": 122,
+    "top": "Das",
+    "top_share": 0.5409836065573771,
+    "by": {
+     "Das": 66,
+     "Kr0emer-Peng": 31,
+     "PQC-X": 12,
+     "LK-Hunter": 3,
+     "Saarinen": 5,
+     "ShanghaiAI": 2,
+     "Other": 2,
+     "Sun": 1
+    }
+   },
+   {
+    "week": 12,
+    "start": "2026-12-07",
+    "n": 119,
+    "top": "Das",
+    "top_share": 0.6050420168067226,
+    "by": {
+     "Das": 72,
+     "Saarinen": 20,
+     "Other": 5,
+     "CryptVerify": 1,
+     "Kr0emer-Peng": 6,
+     "LK-Hunter": 10,
+     "ShanghaiAI": 4,
+     "Xiong-Wang": 1
+    }
+   }
+  ]
+ },
+ "H3": {
+  "scope": {
+   "A: 21 Sep-20 Nov": {
+    "side-channel": 57,
+    "design": 211,
+    "implementation": 296
+   },
+   "B: 21 Nov-4 Dec": {
+    "design": 30,
+    "implementation": 60
+   },
+   "C: 5-12 Dec, ours": {
+    "implementation": 110,
+    "design": 27,
+    "side-channel": 10
+   },
+   "D: 5-12 Dec, others": {
+    "implementation": 27,
+    "design": 13,
+    "side-channel": 7
+   }
+  },
+  "scope_test_A_vs_C": {
+   "chi2": 24.182871052126305,
+   "cramers_v": 0.18442471869725874,
+   "p_perm": 0.0001999600079984003,
+   "n": 711
+  },
+  "severity": {
+   "A: 21 Sep-20 Nov": {
+    "Medium": 128,
+    "High": 54,
+    "Low": 189,
+    "Critical": 185,
+    "Info": 8
+   },
+   "B: 21 Nov-4 Dec": {
+    "Low": 62,
+    "Medium": 10,
+    "Critical": 8,
+    "High": 10
+   },
+   "C: 5-12 Dec, ours": {
+    "Low": 74,
+    "Medium": 37,
+    "High": 21,
+    "Critical": 15
+   },
+   "D: 5-12 Dec, others": {
+    "Low": 30,
+    "Medium": 9,
+    "Critical": 3,
+    "High": 5
+   }
+  },
+  "severity_test_A_vs_C": {
+   "chi2": 34.94317518730359,
+   "cramers_v": 0.22169014243032686,
+   "p_perm": 0.0001999600079984003,
+   "n": 711
+  },
+  "discovery": {
+   "A: 21 Sep-20 Nov": {
+    "Trivial": 250,
+    "Moderate": 252,
+    "Non-trivial": 56,
+    "Hard": 6
+   },
+   "B: 21 Nov-4 Dec": {
+    "Moderate": 35,
+    "Trivial": 49,
+    "Non-trivial": 6
+   },
+   "C: 5-12 Dec, ours": {
+    "Trivial": 48,
+    "Moderate": 98,
+    "Non-trivial": 1
+   },
+   "D: 5-12 Dec, others": {
+    "Moderate": 28,
+    "Trivial": 15,
+    "Non-trivial": 4
+   }
+  },
+  "discovery_test_A_vs_C": {
+   "chi2": 29.24716184087439,
+   "cramers_v": 0.20281826525572672,
+   "p_perm": 0.0001999600079984003,
+   "n": 711
+  },
+  "family": {
+   "A: 21 Sep-20 Nov": {
+    "hash": 100,
+    "kem": 195,
+    "kex": 50,
+    "sign": 219
+   },
+   "B: 21 Nov-4 Dec": {
+    "hash": 9,
+    "kem": 41,
+    "kex": 11,
+    "sign": 29
+   },
+   "C: 5-12 Dec, ours": {
+    "hash": 17,
+    "kem": 55,
+    "kex": 22,
+    "sign": 53
+   },
+   "D: 5-12 Dec, others": {
+    "hash": 8,
+    "kem": 15,
+    "kex": 2,
+    "sign": 22
+   }
+  },
+  "family_test_A_vs_C": {
+   "chi2": 7.48213829517077,
+   "cramers_v": 0.10258363056078011,
+   "p_perm": 0.060787842431513694,
+   "n": 711
+  },
+  "status": {
+   "A: 21 Sep-20 Nov": {
+    "Confirmed": 491,
+    "Probable": 18,
+    "Lead": 24,
+    "Proof gap": 31
+   },
+   "B: 21 Nov-4 Dec": {
+    "Confirmed": 82,
+    "Proof gap": 4,
+    "Lead": 4
+   },
+   "C: 5-12 Dec, ours": {
+    "Confirmed": 133,
+    "Proof gap": 10,
+    "Probable": 3,
+    "Lead": 1
+   },
+   "D: 5-12 Dec, others": {
+    "Confirmed": 42,
+    "Proof gap": 3,
+    "Probable": 2
+   }
+  },
+  "status_test_A_vs_C": {
+   "chi2": 5.261710741937758,
+   "cramers_v": 0.08602579292944007,
+   "p_perm": 0.14417116576684663,
+   "n": 711
+  },
+  "candidates": {
+   "n": 119,
+   "touched_in_window": 78,
+   "prior_median": 6.0,
+   "prior_median_touched": 6.0,
+   "prior_median_untouched": 5.0,
+   "spearman_prior_vs_ours": 0.12456821244050549,
+   "p_perm": 0.1773645270945811
+  }
+ },
+ "H4": {
+  "MechCrypto": {
+   "n": 27,
+   "also_found_by_another": 8,
+   "share": 0.2962962962962963,
+   "wilson95": [
+    0.15852853317647564,
+    0.48481033380837596
+   ],
+   "others_n": 829,
+   "chapman_N": 2581.222222222222,
+   "chapman_se": 668.9966321493408
+  },
+  "LK-Hunter": {
+   "n": 96,
+   "also_found_by_another": 14,
+   "share": 0.14583333333333334,
+   "wilson95": [
+    0.08890124617831179,
+    0.2300199249567662
+   ],
+   "others_n": 766,
+   "chapman_N": 4958.933333333333,
+   "chapman_se": 1128.8809522905613
+  },
+  "CryptVerify": {
+   "n": 14,
+   "also_found_by_another": 12,
+   "share": 0.8571428571428571,
+   "wilson95": [
+    0.600580922361363,
+    0.9599069262620787
+   ],
+   "others_n": 846,
+   "chapman_N": 976.3076923076923,
+   "chapman_se": 94.64070955632911
+  },
+  "Xiong-Wang": {
+   "n": 60,
+   "also_found_by_another": 2,
+   "share": 0.03333333333333333,
+   "wilson95": [
+    0.009189126490150246,
+    0.11363987528925378
+   ],
+   "others_n": 790,
+   "chapman_N": 16082.666666666666,
+   "chapman_se": 7826.705891440607
+  },
+  "Saarinen": {
+   "n": 284,
+   "also_found_by_another": 34,
+   "share": 0.11971830985915492,
+   "wilson95": [
+    0.08694839272705765,
+    0.16263888027309245
+   ],
+   "others_n": 598,
+   "chapman_N": 4876.571428571428,
+   "chapman_se": 738.7986663413485
+  },
+  "Das": {
+   "n": 138,
+   "also_found_by_another": 2,
+   "share": 0.014492753623188406,
+   "wilson95": [
+    0.003983391943439225,
+    0.05130081240845753
+   ],
+   "others_n": 712,
+   "chapman_N": 33034.666666666664,
+   "chapman_se": 16304.201844241803
+  },
+  "capture_counts": {
+   "1": 806,
+   "2": 39,
+   "3": 3
+  },
+  "chao1_all": 9176.666666666666,
+  "mechcrypto_own_report": {
+   "principal": 115,
+   "no_matching_public_entry": 57,
+   "matched": 58,
+   "share_matched": 0.5043478260869565,
+   "wilson95": [
+    0.41431426709691954,
+    0.5941002948073294
+   ],
+   "source": "ePrint 2026/3050 abstract, snapshot 24 Nov"
+  }
+ },
+ "H5": {
+  "n": 185,
+  "classes": 26,
+  "f1": 6,
+  "f2": 6,
+  "good_turing_new_class": 0.032432432432432434,
+  "chao1_classes": 29.0,
+  "abundances": {
+   "Fail-open allocation": 48,
+   "Length handling": 28,
+   "Shared-state race": 18,
+   "Key recovery": 13,
+   "Spec/code mismatch": 11,
+   "Proof gap": 9,
+   "Forgery": 9,
+   "Secret-dependent branch": 8,
+   "Integer overflow": 7,
+   "Parameter mismatch": 4,
+   "Protocol attack": 3,
+   "Wrong constant": 3,
+   "Signature malleability": 3,
+   "Decoder error": 3,
+   "Linear cryptanalysis": 2,
+   "Reduced key space": 2,
+   "Secret-indexed lookup": 2,
+   "Mask reuse": 2,
+   "Secret retention": 2,
+   "Encoding aliases": 2,
+   "Distinguisher": 1,
+   "Lattice attack": 1,
+   "Use after free": 1,
+   "Failure-rate bound": 1,
+   "Wrong digest": 1,
+   "Memory leak": 1
+  },
+  "candidates_per_class": {
+   "Fail-open allocation": 45,
+   "Length handling": 22,
+   "Shared-state race": 16,
+   "Key recovery": 11,
+   "Spec/code mismatch": 10,
+   "Proof gap": 8
+  },
+  "top3_share": 0.5081081081081081
+ }
+}

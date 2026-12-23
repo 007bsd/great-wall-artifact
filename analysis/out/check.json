@@ -1,0 +1,127 @@
+{
+ "a": {
+  "entries": 853,
+  "withdrawn": 5,
+  "active": 848,
+  "ours": 185,
+  "window_all": 194,
+  "ours_in_window": 147,
+  "first7": 192,
+  "cum_14nov": 445,
+  "cum_4dec": 654,
+  "ok": true
+ },
+ "b": {
+  "b1": {
+   "true_a": 450.0,
+   "median_a": 449.45107055713214,
+   "a_q05": 411.92877001463916,
+   "a_q95": 485.3128961978863,
+   "pi_coverage": 0.9,
+   "max_ratio": 2.355966684518271
+  },
+  "b2": {
+   "skip_0.0": 1960.3528784648188,
+   "skip_0.5": 3346.05376344086,
+   "skip_0.9": 13226.642857142857,
+   "skip_0.97": 31767.666666666664
+  },
+  "b3": {
+   "true_classes": 40,
+   "observed": 31.225,
+   "chao1": 41.745987824675325,
+   "gt": 0.0528918918918919,
+   "true_missing": 0.05277761996489848
+  },
+  "ok": true
+ },
+ "c": {
+  "H1 cut 14 Nov +-3d, all entries": [
+   3.1362009515268574,
+   4.825988649998841
+  ],
+  "H1 cut 4 Dec +-3d, all entries": [
+   2.87543031955363,
+   5.699671783990186
+  ],
+  "conf_only": 5.517965968106109,
+  "without_ours_4dec": 1.3713651117121326,
+  "without_ours_14nov": 3.0617665479578604,
+  "H2": {
+   "share": {
+    "3": 0.44316546762589926,
+    "7": 0.6287769784172662,
+    "14": 0.7035971223021583
+   },
+   "null_mean": 0.25364028776978415,
+   "null_q975": 0.274136690647482
+  },
+  "H3": {
+   "implementation": [
+    0.7405405405405405,
+    0.5369532428355958
+   ],
+   "design": [
+    0.20540540540540542,
+    0.3665158371040724
+   ],
+   "Critical": [
+    0.13513513513513514,
+    0.28054298642533937
+   ],
+   "Low": [
+    0.4756756756756757,
+    0.40271493212669685
+   ],
+   "Trivial": [
+    0.34054054054054056,
+    0.45098039215686275
+   ],
+   "Moderate": [
+    0.6162162162162163,
+    0.45098039215686275
+   ],
+   "Non-trivial or Hard": [
+    0.043243243243243246,
+    0.09803921568627451
+   ]
+  },
+  "ext": {
+   "n": 47,
+   "critical": 14,
+   "primary_critical": 11
+  }
+ },
+ "d": {
+  "impl_diff": [
+   0.13948540610202556,
+   0.30141183343505107
+  ],
+  "crit_diff": [
+   -0.28680195871452824,
+   -0.15993678152870525
+  ]
+ },
+ "verdicts": {
+  "H1": {
+   "verdict": "HOLDS",
+   "basis": "all four models, both cut-offs: actual above the 95% forecast interval; best-case ratio 3.1-4.8 (14 Nov) and 2.9-5.7 (4 Dec). With our entries removed the 4 Dec forecast is met (ratio 1.4); the 14 Nov forecast is still missed (ratio 3.1)."
+  },
+  "H2": {
+   "verdict": "HOLDS",
+   "basis": "63% of named searchers' entries fall in their own busiest 7 days, against 25% under a common timeline"
+  },
+  "H3": {
+   "verdict": "HOLDS, and it cuts both ways",
+   "basis": "ours are more implementation (74% vs 54%), fewer Critical (14% vs 28%), and almost none rated Non-trivial or Hard to discover (4% vs 10%); no preference for less-examined candidates (Spearman 0.12, p 0.18)"
+  },
+  "H4": {
+   "verdict": "FAILS as a population estimate; usable as a rate for blind searchers only",
+   "basis": "tracker-wide Chao1 gives 9177 and pairwise Chapman 1,000-33,000: section b shows this is what skipping public findings produces. What survives: a blind run had 58 of 115 results already on record by its own count, and 8 of 27 by the tracker's credits"
+  },
+  "H5": {
+   "verdict": "HOLDS",
+   "basis": "26 classes seen, Chao1 29, chance the next finding opens a new class 3.2%; three classes carry 51% of the 185. Class labels are ours."
+  }
+ }
+}
