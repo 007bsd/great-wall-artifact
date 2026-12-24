@@ -1,8 +1,8 @@
-# Eight Days at the Great Wall: data and scripts
+# After the Gold Rush: data and scripts
 
 Data and scripts for Section 7, "Analysis of the public record", of the paper
-*Eight Days at the Great Wall: AI-Assisted Cryptanalysis of the NGCC Round-1
-Candidates* by Bhabani Sankar Das.
+*After the Gold Rush: Eight Days of AI-Assisted Cryptanalysis of the Chinese
+NGCC Round-1 Candidates* by Bhabani Sankar Das.
 
 The attacks of the paper are not reproduced here. Each has a public report
 with its reproducer in the
