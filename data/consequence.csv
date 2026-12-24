@@ -1,0 +1,186 @@
+id,severity,type,consequence,shared,title
+hash-02-3,Critical,Linear cryptanalysis,LEVEL,True,The invertible AXIS state caps AXIS-768 and AXIS-1024 second-preimage security below their claims
+hash-02-4,Critical,Reduced key space,LEVEL,True,Digest alignment gives below-target AXIS-768 and AXIS-1024 preimage routes
+hash-03-2,Low,Integer overflow,MEM,False,Declared lengths within 512 bits of 2^64 wrap the padded-buffer size
+hash-12-3,Medium,Protocol attack,HASHX,False,"The final block is not separated, so the digest and 64 hidden bits determine the digest of a rate-cancelling extension"
+hash-13-2,Medium,Protocol attack,HASHX,False,JuziHash-1024's digest alone determines the digest of a rate-cancelling extension
+hash-17-3,Low,Integer overflow,MEM,False,Seven declared lengths just below 2^64 wrap the last-block copy size
+hash-20-7,Low,Length handling,INTEROP,False,XOF output requests near 2^31 bits return success without output
+hash-24-4,Low,Integer overflow,MEM,False,Declared lengths within two blocks of 2^64 give a first-block digest or a call that never returns
+hash-25-3,Low,Integer overflow,MEM,False,Declared lengths within one rate of 2^64 wrap the padded-buffer size in the reference implementation
+hash-27-2,Low,Integer overflow,MEM,False,"Declared lengths within one rate of 2^64 wrap the padded size, and the bit copy writes past it"
+hash-31-1,Medium,Distinguisher,HASHX,True,Cross-domain distinguisher between same-width ZC-DMC instances
+kem-01-5,Low,Fail-open allocation,KEMKEY,True,Failed hash or KDF allocations leave the previous session key or a stale-stack secret key
+kem-01-6,Low,Length handling,MEM,True,Encapsulation and decapsulation ignore the declared public-key and ciphertext lengths
+kem-02-10,Medium,Length handling,SIDE,False,"The KEM API ignores declared input lengths, and the supplier of a short input learns the byte after it"
+kem-03-7,Low,Spec/code mismatch,INTEROP,False,The API wrapper returns a decapsulation-failure code on implicit rejection
+kem-06-6,Low,Length handling,MEM,True,Short ciphertexts and public keys reach BRA's fixed-size parsing
+kem-07-4,Low,Length handling,MEM,True,Short ciphertexts and public keys reach BRQC's fixed-size parsing
+kem-10-5,Low,Length handling,MEM,True,Short ciphertexts and public keys reach the fixed-size parsers
+kem-11-3,Low,Fail-open allocation,KEMKEY,True,A failed hash allocation leaves the previous session key in encapsulation or a stale-stack seed in key generation
+kem-13-5,Low,Fail-open allocation,KEMKEY,True,DKEM returns an unwritten key buffer when its KDF fails and a stale-stack key pair when its seed expansion fails
+kem-19-5,Low,Secret-indexed lookup,SIDE,False,Decapsulation stores and multiplies at the secret positions of s
+kem-19-6,Low,Secret-dependent branch,SIDE,False,The fixed-weight sampler rejects and indexes on secret coins
+kem-19-7,Low,Secret-dependent branch,SIDE,False,Secret-key unpacking branches on bytes equal to 0xFF
+kem-19-8,High,Fail-open allocation,KEMKEY,False,A failed allocation in Lore's SM3 XOF makes key generation return one fixed key pair
+kem-19-9,Low,Fail-open allocation,KEMKEY,False,"Lore's `sm3_kdf` ignores the helper status, so a failed allocation leaves the session key unwritten or stale"
+kem-22-3,Low,Spec/code mismatch,INTEROP,False,Encryption and decryption pack the message and c_m components in ascending x-degree order
+kem-22-4,Low,Fail-open allocation,KEMKEY,False,A failed hash allocation leaves the previous session key in encapsulation
+kem-24-2,Low,Length handling,MEM,True,Unvalidated ciphertext and public-key lengths overrun buffers or bypass the comparison
+kem-24-6,Low,Spec/code mismatch,INTEROP,False,"The message coding reverses the bits of every nibble, so a peer that follows Algorithm 7 and BytesToBits does not interoperate"
+kem-24-7,Low,Wrong constant,INTEROP,False,"The Minal B2 code uses (q−1)/2 and (q−1)/4 instead of q/2 and q/4, so a Scabbard-512 peer that follows eq. (1.7) agrees on about 2% of shared secrets"
+kem-25-9,Low,Spec/code mismatch,INTEROP,True,"Pt2noise puts the parity block first, so a peer that follows Fig. 4 does not interoperate"
+kem-26-11,Low,Spec/code mismatch,INTEROP,False,The API wrapper returns a decapsulation-failure code on implicit rejection
+kem-30-5,Low,Fail-open allocation,INTEROP,False,"Failed XOF allocations make PolarLAC's key generation, encapsulation and decapsulation return wrong results with success"
+kem-35-3,Medium,Proof gap,PROOF,False,"Without the Gaussian and independence steps, Eq. (9) no longer certifies a 2^-512 failure rate for Scloud+-512"
+kem-39-9,Low,Length handling,MEM,True,"Decapsulation reads past the error-locator array, and the KEM API reads past short ciphertexts and public keys"
+kem-40-6,Medium,Fail-open allocation,KEMKEY,True,Failed hash allocations make the encryption coins public or return the rejection secret
+kem-40-9,Low,Secret-dependent branch,SIDE,False,"At the submitted flags, GCC compiles the sign selection of the encryption noise into a branch in yuanyang-512"
+kem-40-10,Medium,Fail-open allocation,KEMKEY,False,A failed DRBG instantiation in encryption makes the encapsulated key computable from the ciphertext
+kem-41-11,Low,Length handling,MEM,False,"Four optimized ZEN trees drop the reference length checks, so short inputs are read past their end"
+kex-03-9,Critical,Key recovery,SK,True,The embedded BiT signing oracle enables credential recovery and impersonation
+kex-03-19,Critical,Key recovery,LEVEL,False,The embedded BiT signer's κ-bit mask seed lets stored handshake signatures be searched for the long-term key below every level
+kex-03-20,Critical,Lattice attack,LEVEL,False,With a Z-shaped basis profile the primal attack puts the CreTAKE-512 ZEN keys below 512 bits
+kex-05-14,Critical,Key recovery,LEVEL,False,The embedded Shuttle signer's λ-bit masking seed lets a passive observer recover identity keys below every Loom level
+kex-07-2,Low,Length handling,MEM,True,Short protocol messages and peer keys reach fixed-size decoding without a length check
+kex-07-7,Low,Spec/code mismatch,INTEROP,False,"Pt2noise puts the parity block first, so a peer that follows Fig. 6 never completes a session with the submitted code"
+kex-09-11,Critical,Key recovery,LEVEL,False,Same-key multi-instance decoding of the static TriQ-KEM ciphertexts puts all TriQ-KEX sets below target
+sign-01-1,High,Signature malleability,FORGE,True,Trivial signature malleability violates SUF-CMA
+sign-01-2,High,Decoder error,MEM,True,Malformed hint counts cause an attacker-controlled stack write
+sign-01-14,Medium,Fail-open allocation,SK,False,"A failed seed-expansion allocation in key generation leaves the mask key as stack residue, which can give s1 from one signature"
+sign-05-11,High,Shared-state race,SK,False,"Concurrent signing masks the witness with another call's VOLE values, exposing the signing key"
+sign-08-5,Medium,Mask reuse,SK,True,The sign byte of one attempt is reused as mask sign bits of the next
+sign-11-11,Medium,Fail-open allocation,FORGE,False,At n > 32 a failed hash allocation yields a valid signature that allows grafting forgeries
+sign-12-10,Medium,Fail-open allocation,SK,False,"A failed hash allocation makes the VOLE root key stack residue, which in some builds gives the secret key from one signature"
+sign-15-2,High,Signature malleability,FORGE,True,Non-canonical hint encodings violate SUF-CMA
+sign-19-12,Medium,Fail-open allocation,FORGE,False,"The reference SM3 trees ignore failed XOF expansions, so a failed bitmask expansion yields a signature that allows grafting forgeries"
+sign-22-9,Low,Length handling,MEM,True,The signature API ignores declared key lengths and over-reads short keys
+sign-22-12,Low,Shared-state race,INTEROP,False,Concurrent first verifications race on the lazily built rANS tables and reject honest signatures
+sign-23-4,Low,Length handling,MEM,True,The signature API ignores declared key lengths and over-reads short keys
+sign-23-8,Low,Length handling,INTEROP,False,Signing and verification refuse every message longer than 8 KiB
+sign-24-6,High,Shared-state race,FORGE,True,"Signing and verification use static workspaces and fail, crash or accept an altered message under concurrent calls"
+sign-29-3,High,Length handling,MEM,True,Unchecked signature length overflows the verifier's path buffer
+sign-32-6,Medium,Fail-open allocation,SK,False,A failed matrix-DRBG instantiation in key generation publishes a key that anyone can sign for
+sign-14-10,Critical,Forgery,FORGE,False,"The Lynxer-160 S2 constraint holds for any output at a zero input, so most public keys admit a key-free forgery"
+sign-10-3,Critical,Forgery,LEVEL,True,Unsalted hash targets permit below-level signature transfers (extended to Facto-DSA-256 through projective targets)
+sign-10-7,Medium,Proof gap,PROOF,False,"The homogeneous public map breaks Assumption 1, so Theorem 1 gives no bound"
+sign-26-9,Medium,Proof gap,PROOF,False,"The verifier omits Algorithm 28's condition (a), so the special-soundness theorem does not cover it"
+sign-26-10,Low,Spec/code mismatch,INTEROP,False,"Algorithm 28 picks the wrong kernel generator, so a verifier written from the specification rejects honest signatures"
+sign-24-8,Critical,Forgery,LEVEL,False,"The degree-6 regularity check has no margin at ιτ = λ, so Sigurd-256 and -512 forgeries cost less than their targets"
+sign-24-9,Critical,Key recovery,SK,False,"The single-code commitment pads Sigurd-128 and -512 with only Q_VC random coefficients, so a few signatures reveal the witness"
+sign-21-9,Critical,Forgery,LEVEL,False,"The third challenge reserves no bit for the degree-2 QuickSilver check, so a key-free forgery costs 2^(λ−1) hash calls"
+sign-12-8,Critical,Reduced key space,LEVEL,False,"Key generation fixes two key bits, so exhaustive search needs only 2^(λ−2) Gala evaluations"
+sign-05-10,Critical,Mask reuse,SK,False,"The VOLEHash pad reuses the second QuickSilver mask, so each degree-3 signature exposes λF bits of a cubic function of the witness"
+sign-18-9,High,Proof gap,PROOF,False,"Theorem 14 charges a constant bad-set density per signing query, so its bound exceeds one after a few queries"
+sign-18-10,High,Proof gap,PROOF,False,The Origami-128 EUF-CMA proof loses its bound at 2^64 salt trials
+sign-33-10,High,Shared-state race,SK,False,Concurrent key generations share static buffers and return public keys that anyone can sign for
+sign-33-11,Medium,Proof gap,PROOF,False,"Honest signatures avoid the diagonal layer's secret hyperplanes, so the EUF-CMA proof's signing simulation does not hold"
+sign-09-5,Medium,Fail-open allocation,SK,False,"Discarded pseudoXOF failures give a zero trapdoor, vinegar reuse that reveals the trapdoor, and a stale verification target"
+sign-31-10,Medium,Signature malleability,FORGE,False,The negated signature vector verifies because the verification map is homogeneous
+sign-33-12,Low,Secret retention,SIDE,False,"Key generation leaves F∘T in a static buffer, and the compiler removes its wipes of S and T"
+sign-09-6,Low,Length handling,MEM,False,Impossible-length messages wrap the message-copy allocation in signing and verification
+sign-31-11,Low,Integer overflow,INTEROP,False,The TSUOV-512 AVX2 verifier reads 16-bit sums as signed and rejects some honest signatures
+sign-31-12,Low,Secret-indexed lookup,SIDE,False,Signing multiplies by E and eliminates rows through GF(31) tables indexed by secret values
+sign-03-2,High,Forgery,LEVEL,True,"FORS+C accumulation gives a below-target fresh-message forgery (extended to the 256-, 384- and 512-bit sets)"
+sign-18-8,Medium,Fail-open allocation,FORGE,True,A failed allocation in target derivation makes the all-zero signature verify (extended to the signer's sign-known stream)
+sign-02-2,Critical,Key recovery,SK,True,A shared bimodal sign leaks equivalent BiT-128 and BiT-256 signing keys (extended to BiT-256 and BiT-512)
+sign-07-3,Critical,Key recovery,SK,True,Compressed signatures enable practical equivalent-key recovery and forgery (extended to CS-256 and CS-512)
+sign-08-2,Critical,Key recovery,SK,True,The compression-consistency restart leaks an equivalent DARTS-128 signing key (extended to DARTS-256 and DARTS-512)
+sign-15-7,Critical,Key recovery,SK,True,Finite mask support leaks the specified ATLAS-128 signing key (extended to ATLAS-256 and ATLAS-512)
+sign-22-4,Critical,Key recovery,SK,True,"An undersized rejection envelope permits practical secret-tail recovery and forgery (extended to Rhyme-SHAKE-256, -384 and -512)"
+sign-10-4,Medium,Key recovery,SK,True,Honest signatures fix values of secret linear forms (extended to the last-level character)
+sign-14-9,Critical,Forgery,LEVEL,True,"The third challenge reserves no bit for the degree-2 QuickSilver check, so a key-free forgery costs 2^(λ−1) hash calls"
+sign-12-9,Critical,Forgery,LEVEL,True,"The third challenge reserves no bits for the degree-3 QuickSilver check, so a key-free forgery costs 2^(λ−1.58) hash calls"
+sign-13-9,Critical,Forgery,LEVEL,True,"The third challenge reserves no bit for the degree-2 QuickSilver check, so a key-free forgery costs 2^(λ−1) hash calls"
+sign-05-9,Critical,Forgery,LEVEL,True,"The third challenge reserves no bit for the degree-d QuickSilver check, so a key-free forgery costs 2^(λF − log2 d) hash calls"
+kem-39-12,High,Integer overflow,PROOF,False,"WeaverKEM-512 adds eight Montgomery products in 16 bits, so honest operations fail far above the stated failure rate"
+sign-34-8,Medium,Proof gap,PROOF,False,"Delta1 takes its cosine from a polynomial for cos(c) on the unreduced centre, not cos(2πc)"
+kem-41-10,Low,Parameter mismatch,INTEROP,False,"The Cortex-M4 ZEN-256 code derives K and ρ from a 1024-bit hash output, so its sessions with other ZEN-256 code never agree"
+sign-08-3,Low,Parameter mismatch,INTEROP,True,Reference and AVX2 DARTS expand different public matrices (extended to the FIPS202 DARTS512 trees)
+sign-05-8,High,Fail-open allocation,FORGE,False,"A failed buffer allocation drops the message, so a signature on the empty message verifies for long messages"
+kex-08-7,Low,Shared-state race,MEM,False,Concurrent key generations and derivations share the file-scope kernel-point workspace and abort
+kem-20-7,Low,Shared-state race,INTEROP,False,"The reference AES expansion of A keeps its block pointer in a file-scope variable, so concurrent calls use a wrong A"
+kem-32-7,Low,Use after free,MEM,False,"The optimized root finder reuses its freed scratch polynomials, so low-degree ciphertexts decapsulated first corrupt the heap"
+kem-32-8,High,Shared-state race,KEMKEY,False,"Key generation zeroes the shared DRBG while reseeding it, so a concurrent encapsulation can have a public session key"
+sign-22-11,High,Shared-state race,SK,False,"Concurrent signing reads another key's secret basis from static caches, so a co-resident key holder recovers that key"
+kem-32-9,High,Shared-state race,KEMKEY,False,"The optimized tree shares its key caches and root-finding scratch between threads, so an encapsulation can be decapsulated under another caller's key"
+kem-05-3,High,Shared-state race,KEMKEY,False,"Concurrent calls share one unlocked DRBG that each call reseeds through a zero state, exposing session keys and key pairs"
+kem-37-6,High,Shared-state race,KEMKEY,False,"Concurrent calls share the static PRNG context and PKE workspaces, giving two callers one key pair or another recipient the session key"
+kem-07-7,Low,Shared-state race,MEM,False,An unlocked reference count lets concurrent KEM calls free the quotient-ring modulus under each other
+kem-06-9,Low,Shared-state race,MEM,False,An unlocked reference count lets concurrent KEM calls free the quotient-ring modulus under each other
+sign-12-7,High,Shared-state race,SK,False,Unsynchronised lazy QuickSilver tables let overlapping first signing calls publish a second opening that gives the secret key
+sign-14-8,Low,Shared-state race,INTEROP,True,"The AES key-schedule cache is shared between calls, so concurrent signing and verification fail"
+sign-21-6,Low,Shared-state race,INTEROP,True,"The AES key-schedule cache is shared between calls, so concurrent calls fail and generate unusable key pairs"
+kex-09-10,High,Shared-state race,KEMKEY,True,"Concurrent calls share the static PRNG context and PKE workspaces, giving two parties one static key pair or a static key that opens without a secret"
+kem-33-9,High,Shared-state race,KEMKEY,True,"Concurrent calls share the optimized PRNG context and PKE workspaces, leaving encapsulations that any eavesdropper decodes"
+kex-09-6,High,Protocol attack,KEMKEY,False,A reflected initiator ciphertext cancels two session-key terms when the peer key is the initiator's own
+kex-09-7,High,Fail-open allocation,KEMKEY,False,A failed allocation in static key generation returns success with a publicly computable key pair
+kem-35-2,Medium,Fail-open allocation,KEMKEY,False,SM3-family hash failures give a fixed key pair or a public shared secret
+kex-07-5,Medium,Failure-rate bound,PROOF,False,"The submitted NEV-AKE-C2 key distributions give a 2^-141.6 failure bound, not the published 2^-162"
+kem-23-5,Medium,Fail-open allocation,KEMKEY,True,Failed hash or seeding allocations give an all-zero encapsulated key or a publicly computable key pair
+hash-07-3,Low,Proof gap,PROOF,False,"Theorem 2's indifferentiability bound does not hold for Dragon-XOF-256 and -384, whose squeezing rate exceeds the capacity"
+kem-08-4,Low,Parameter mismatch,INTEROP,False,"BW-KEM-c128 draws the encryption error e1 from B6, while Fig. 2 and the stated failure rate use B5"
+kem-20-4,Low,Spec/code mismatch,INTEROP,False,"S, R, U and V are filled and serialised column by column against the specified row-major order"
+kex-01-6,Low,Fail-open allocation,KEMKEY,False,ADKEX-512 returns an unwritten session-key buffer when its KDF fails
+kex-01-7,Low,Secret retention,SIDE,False,"Initiator state is not erased after key derivation, although Figure 1 requires it"
+sign-16-7,Low,Spec/code mismatch,INTEROP,False,"The samplers apply the key-decoding map Dec_b to the XOF fields, which the specified D_A, D_y and D_s do not"
+kem-22-2,Low,Spec/code mismatch,INTEROP,False,"The samplers apply the key-decoding map Dec_b to the XOF fields, which the specified D_A and D_s do not"
+kem-23-3,Low,Length handling,MEM,True,The KEM API ignores declared input lengths and over-reads short buffers
+hash-07-4,Low,Linear cryptanalysis,PROOF,False,"One round of Dragon-p has linear approximations with correlation 1, against the certified one-round bound"
+hash-11-6,Low,Wrong digest,INTEROP,False,The optimized assembly for Garnet-512 at rates 512 to 896 drops the padding bit of byte-aligned messages
+hash-18-4,Low,Length handling,MEM,False,The MEGASCON-768 and -1024 reference implementations index messages with int arithmetic and crash on 2 GiB messages
+hash-18-5,Low,Length handling,MEM,False,Declared lengths within one block of 2^64 wrap the padded-buffer size
+hash-19-7,Low,Length handling,MEM,False,"Declared lengths within 1,152 bits of 2^64 wrap the padded-buffer size"
+hash-20-5,Low,Length handling,MEM,False,The Mozi-768 and -1024 reference implementations index messages with int arithmetic and crash on 2 GiB messages
+hash-20-6,Low,Length handling,MEM,False,Declared lengths within one block of 2^64 wrap the padded-buffer size
+hash-33-3,Low,Proof gap,PROOF,False,"Theorem 2's indifferentiability bound does not hold for Thunder-XOF-256 and -384, whose squeezing rate exceeds the capacity"
+kem-02-9,Medium,Fail-open allocation,KEMKEY,False,Failed allocations return an all-zero session key or a public key pair
+kem-04-7,Medium,Fail-open allocation,KEMKEY,False,A failed XOF allocation samples the secret key or the encryption coins from the public seed
+kem-08-5,Medium,Fail-open allocation,KEMKEY,False,A failed hash allocation gives a fixed C256/C512 key pair or an all-zero encapsulated key
+kem-12-5,Low,Fail-open allocation,KEMKEY,False,A failed allocation in CTL's EXPAND returns an unwritten shared-secret buffer
+kem-14-7,Low,Fail-open allocation,KEMKEY,False,A failed hash allocation leaves the previous session key in encapsulation
+kem-15-9,Low,Fail-open allocation,KEMKEY,False,"Hash, PRF and KDF failures return success with unwritten buffers"
+kem-16-3,High,Fail-open allocation,KEMKEY,False,A failed allocation in HARE's symmetric wrappers returns success with a publicly computable key pair or an all-zero key
+kem-17-9,Medium,Fail-open allocation,KEMKEY,False,Failed helper allocations give a fixed key pair or a session key computable from the ciphertext
+kem-20-5,Low,Secret-dependent branch,SIDE,False,"With Clang, the E8 decoder branches on one decrypted message bit per block"
+kem-21-6,Low,Fail-open allocation,KEMKEY,False,A failed hash allocation returns an unwritten shared secret or the previous recipient's session key
+kem-24-5,Medium,Fail-open allocation,KEMKEY,False,"If every secret-sampling allocation after the first fails, key generation returns a secret that anyone recovers from the public key"
+kem-27-4,Medium,Fail-open allocation,KEMKEY,False,A failed sampler allocation returns a key pair whose secret follows from the public key
+kem-28-5,Medium,Fail-open allocation,KEMKEY,False,A failed hash allocation in encapsulation returns success with a key computable from the ciphertext
+kem-28-6,Low,Spec/code mismatch,INTEROP,False,"CBD1 and the SOTP check use an interleaved bit order, so an encapsulator that follows Algorithm 6 is rejected"
+kem-32-6,Critical,Key recovery,KEMKEY,False,"The optimized decoder accepts low-weight syndromes with a public error vector, and decapsulation queries recover the challenge key"
+kem-34-7,Medium,Fail-open allocation,KEMKEY,True,Failed XOF allocations give a publicly solvable key pair or the previous session key
+kem-34-9,Low,Secret-dependent branch,SIDE,False,"With Clang's link-time optimisation, decapsulation branches on the validity bit before copying the rejection key"
+kem-37-4,Low,Wrong constant,INTEROP,False,A wrong Barrett constant drops positions from the TriQ-KEM-256 and -384 secret vectors
+kem-37-5,Low,Decoder error,INTEROP,False,The optimized TriQ-KEM-128 Reed–Muller decoder can return the farther codeword inside its decoding radius
+kem-38-10,Low,Length handling,MEM,False,Encapsulation ignores the declared public-key length
+kem-38-9,Medium,Fail-open allocation,KEMKEY,False,A failed coin-seeding allocation makes the encapsulated key computable from the ciphertext
+kem-39-11,Medium,Fail-open allocation,KEMKEY,False,"If every noise-PRF allocation after the first fails, key generation returns a secret that is recoverable from the WeaverKEM-128 public key"
+kem-41-9,Low,Secret-dependent branch,SIDE,False,"With Clang, decapsulation loads the returned key from an address chosen by the validity bit"
+kex-02-8,Medium,Fail-open allocation,KEMKEY,False,A failed hash allocation in key generation makes the C256/C512 long-term key public
+kex-02-9,Low,Parameter mismatch,INTEROP,False,"AFS-KEX C128 draws the encryption error e1 from B6, while Fig. 1 and the stated failure rates use B5"
+kex-03-16,Medium,Fail-open allocation,KEMKEY,False,A failed session-key KDF allocation makes the responder finish with an all-zero key
+kex-03-17,Medium,Fail-open allocation,SK,False,Failed allocations in the embedded BiT signer leak the long-term signing key through handshake signatures
+kex-03-18,Low,Secret-dependent branch,SIDE,False,"With Clang, the embedded ZEN decapsulation loads the returned key from an address chosen by the validity bit"
+kex-04-7,Low,Fail-open allocation,KEMKEY,False,DKEX-512 returns an unwritten session-key buffer when its KDF fails
+kex-05-12,Medium,Fail-open allocation,SK,False,A failed DRBG allocation in Loom's XOF wrapper exposes the long-term signing key
+kex-05-13,Low,Length handling,MEM,False,The KEX wrappers ignore message and peer-key lengths and read past short inputs
+kex-09-8,Low,Wrong constant,INTEROP,False,A wrong Barrett constant drops positions from the TriQ-KEX-256 and -384 secret vectors
+kex-09-9,Low,Decoder error,INTEROP,False,The optimized TriQ-KEX-128 Reed–Muller decoder can return the farther codeword inside its decoding radius
+sign-02-6,Medium,Fail-open allocation,SK,True,Failed allocations in the BiT XOF helpers make signing use stale masks and leak the signing key
+sign-07-12,Medium,Fail-open allocation,SK,False,A failed mask-seed allocation makes signing reuse the previous call's masks and leaks the secret key
+sign-07-6,Critical,Key recovery,LEVEL,True,"Signing masks use only half of the mask seed, and about 2^65 CS-128 signatures give the signing key"
+sign-08-11,High,Fail-open allocation,SK,False,A failed allocation in the SM3 XOF wrappers makes one signature reveal the signing key
+sign-11-10,Low,Length handling,MEM,False,The signature API ignores declared key lengths
+sign-14-7,High,Fail-open allocation,FORGE,False,"A failed buffer allocation drops the message, so a signature on the empty message verifies for long messages"
+sign-15-20,Medium,Fail-open allocation,SK,False,Discarded pseudoXOF failures make the verifier reuse the previous digest and the signer reuse the previous mask
+sign-17-5,Medium,Fail-open allocation,SK,False,A failed mask allocation makes signing reuse a mask polynomial and leaks most of s1
+sign-20-6,Low,Length handling,MEM,False,The signature API ignores declared key lengths
+sign-21-5,High,Fail-open allocation,FORGE,False,"A failed buffer allocation drops the message, so a signature on the empty message verifies for long messages"
+sign-23-5,Low,Secret-dependent branch,SIDE,False,"With Clang, the ApproxLog row scan branches on the secret segment index during signing"
+sign-26-6,Low,Memory leak,MEM,False,Every verification and every signature leaks the isogeny chain's step array
+sign-26-7,Medium,Length handling,MEM,False,"An unchecked signature byte sets the verifier's chain length, and a short chain overruns its stack arrays"
+sign-29-10,Medium,Encoding aliases,FORGE,False,Four unused public-key bits give every Tins128 and Tins512 key 16 accepted encodings
+sign-29-11,Low,Length handling,MEM,False,A 4 GiB message makes signing and verification write past a 64-byte heap block
+sign-29-12,Low,Length handling,MEM,False,The signature API ignores declared key lengths
+sign-32-5,Medium,Encoding aliases,FORGE,False,"The F3 decoder accepts an unused trit code and padding bits, so signatures and public keys have aliases"

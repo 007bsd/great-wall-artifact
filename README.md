@@ -1,6 +1,6 @@
 # After the Gold Rush: data and scripts
 
-Data and scripts for Section 7, "Analysis of the public record", of the paper
+Data and scripts for Section 8, "Analysis of the public record", of the paper
 *After the Gold Rush: Eight Days of AI-Assisted Cryptanalysis of the Chinese
 NGCC Round-1 Candidates* by Bhabani Sankar Das.
 
@@ -16,10 +16,11 @@ and the paper cites the ngcc.dev entry for each.
 | `analysis/out/record.csv` | The record: 853 ngcc.dev entries (848 active, 5 withdrawn) parsed from the candidate pages as saved on 14 December 2026 |
 | `analysis/out/MANIFEST.md5` | MD5 sums of the saved pages |
 | `data/entries.csv`, `data/ledger_2026-12-13.yaml` | The 185 findings credited to this work, as of 13 December 2026, with our defect-class labels |
+| `data/consequence.csv` | The same 185 findings with what the attacker obtains (the classes of Figure 8): SK signing key or witness exposed, KEMKEY session key or KEM key pair exposed, FORGE forgery or malleability without the key, LEVEL attack cost below the claimed level, PROOF security argument does not cover the scheme, HASHX hash distinguisher or extension, MEM memory safety, crash or non-termination, SIDE side channel or secret retention, INTEROP wrong result or interoperability failure |
 | `analysis/parse.py` | Builds `record.csv` from saved pages |
-| `analysis/analyze.py` | Computes every number of Section 7 into `out/results.json` |
+| `analysis/analyze.py` | Computes every number of Section 8 into `out/results.json` |
 | `analysis/check.py` | Second-route recount, estimators on simulated data with known truth, sensitivity, bootstrap; writes `out/CHECK.md` |
-| `analysis/figures.py` | Draws the figures of Section 7 into `analysis/fig/` |
+| `analysis/figures.py` | Draws the figures of Section 8 into `analysis/fig/` |
 | `data/fetch_pages.py` | Fetches the current candidate pages from ngcc.dev |
 
 ## Run
