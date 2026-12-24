@@ -1,0 +1,1307 @@
+{
+ "all": {
+  "rows": [
+   {
+    "day": 14,
+    "date": "2026-10-04",
+    "held": 303,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 300.4001522272572,
+    "top_upper": 334.3709812544716,
+    "actual": 127
+   },
+   {
+    "day": 15,
+    "date": "2026-10-05",
+    "held": 322,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 309.905391420268,
+    "top_upper": 344.4094861291587,
+    "actual": 111
+   },
+   {
+    "day": 16,
+    "date": "2026-10-06",
+    "held": 359,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 364.26370508706674,
+    "top_upper": 418.02736678178485,
+    "actual": 74
+   },
+   {
+    "day": 17,
+    "date": "2026-10-07",
+    "held": 359,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 323.3291127136202,
+    "top_upper": 358.5725677003357,
+    "actual": 74
+   },
+   {
+    "day": 18,
+    "date": "2026-10-08",
+    "held": 361,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 294.43507575799003,
+    "top_upper": 328.0669324868698,
+    "actual": 73
+   },
+   {
+    "day": 19,
+    "date": "2026-10-09",
+    "held": 366,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 276.14580795749004,
+    "top_upper": 308.71637343998503,
+    "actual": 68
+   },
+   {
+    "day": 20,
+    "date": "2026-10-10",
+    "held": 366,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 251.961457727114,
+    "top_upper": 285.77991491716665,
+    "actual": 68
+   },
+   {
+    "day": 21,
+    "date": "2026-10-11",
+    "held": 366,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 231.49356885747355,
+    "top_upper": 297.3683876951093,
+    "actual": 69
+   },
+   {
+    "day": 22,
+    "date": "2026-10-12",
+    "held": 368,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 216.83074090069388,
+    "top_upper": 282.89364405138184,
+    "actual": 71
+   },
+   {
+    "day": 23,
+    "date": "2026-10-13",
+    "held": 373,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 208.10386518870874,
+    "top_upper": 275.2932944097059,
+    "actual": 66
+   },
+   {
+    "day": 24,
+    "date": "2026-10-14",
+    "held": 373,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 194.03158938258872,
+    "top_upper": 265.89810998859946,
+    "actual": 68
+   },
+   {
+    "day": 25,
+    "date": "2026-10-15",
+    "held": 375,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 184.00173585600166,
+    "top_upper": 260.10736369831454,
+    "actual": 68
+   },
+   {
+    "day": 26,
+    "date": "2026-10-16",
+    "held": 375,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 172.84847159739115,
+    "top_upper": 255.02167061654666,
+    "actual": 68
+   },
+   {
+    "day": 27,
+    "date": "2026-10-17",
+    "held": 407,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 197.99770104729797,
+    "top_upper": 263.8431476033634,
+    "actual": 38
+   },
+   {
+    "day": 28,
+    "date": "2026-10-18",
+    "held": 407,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 186.5772631478234,
+    "top_upper": 252.65568231901318,
+    "actual": 76
+   },
+   {
+    "day": 29,
+    "date": "2026-10-19",
+    "held": 409,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 178.3855272382929,
+    "top_upper": 243.197590640898,
+    "actual": 99
+   },
+   {
+    "day": 30,
+    "date": "2026-10-20",
+    "held": 413,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 172.92388944873366,
+    "top_upper": 237.1694026847802,
+    "actual": 115
+   },
+   {
+    "day": 31,
+    "date": "2026-10-21",
+    "held": 415,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 166.04928130093526,
+    "top_upper": 230.0416749299605,
+    "actual": 113
+   },
+   {
+    "day": 32,
+    "date": "2026-10-22",
+    "held": 416,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 158.8723628756085,
+    "top_upper": 223.1487276045141,
+    "actual": 143
+   },
+   {
+    "day": 33,
+    "date": "2026-10-23",
+    "held": 416,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 151.4542364508967,
+    "top_upper": 216.64103146116975,
+    "actual": 148
+   },
+   {
+    "day": 34,
+    "date": "2026-10-24",
+    "held": 418,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 146.27629563966562,
+    "top_upper": 212.18436240200856,
+    "actual": 146
+   },
+   {
+    "day": 35,
+    "date": "2026-10-25",
+    "held": 418,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 139.93840394673467,
+    "top_upper": 225.71490884863275,
+    "actual": 149
+   },
+   {
+    "day": 36,
+    "date": "2026-10-26",
+    "held": 419,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 134.83485862526933,
+    "top_upper": 219.3797896015567,
+    "actual": 160
+   },
+   {
+    "day": 37,
+    "date": "2026-10-27",
+    "held": 419,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 129.39071182040956,
+    "top_upper": 212.82870393868964,
+    "actual": 160
+   },
+   {
+    "day": 38,
+    "date": "2026-10-28",
+    "held": 420,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 125.02408802378673,
+    "top_upper": 207.6725765495138,
+    "actual": 159
+   },
+   {
+    "day": 39,
+    "date": "2026-10-29",
+    "held": 420,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 120.29688495133365,
+    "top_upper": 202.2679590921275,
+    "actual": 160
+   },
+   {
+    "day": 40,
+    "date": "2026-10-30",
+    "held": 421,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 116.52300978139613,
+    "top_upper": 197.99391851082893,
+    "actual": 159
+   },
+   {
+    "day": 41,
+    "date": "2026-10-31",
+    "held": 425,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 114.83168189792367,
+    "top_upper": 195.8808229728141,
+    "actual": 182
+   },
+   {
+    "day": 42,
+    "date": "2026-11-01",
+    "held": 430,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 113.84235502375753,
+    "top_upper": 194.39891366887622,
+    "actual": 177
+   },
+   {
+    "day": 43,
+    "date": "2026-11-02",
+    "held": 433,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 111.7368377879765,
+    "top_upper": 191.6403886133823,
+    "actual": 176
+   },
+   {
+    "day": 44,
+    "date": "2026-11-03",
+    "held": 433,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 108.04335820153152,
+    "top_upper": 186.9403164341245,
+    "actual": 176
+   },
+   {
+    "day": 45,
+    "date": "2026-11-04",
+    "held": 433,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 104.56943508271554,
+    "top_upper": 182.59210399375758,
+    "actual": 179
+   },
+   {
+    "day": 46,
+    "date": "2026-11-05",
+    "held": 434,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 101.82642298780551,
+    "top_upper": 179.17188997084466,
+    "actual": 210
+   },
+   {
+    "day": 47,
+    "date": "2026-11-06",
+    "held": 434,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 98.71808969898258,
+    "top_upper": 175.3817836222122,
+    "actual": 220
+   },
+   {
+    "day": 48,
+    "date": "2026-11-07",
+    "held": 434,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 95.78051236663707,
+    "top_upper": 171.84881240398983,
+    "actual": 237
+   },
+   {
+    "day": 49,
+    "date": "2026-11-08",
+    "held": 435,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 93.4836390825221,
+    "top_upper": 170.4473105010042,
+    "actual": 294
+   },
+   {
+    "day": 50,
+    "date": "2026-11-09",
+    "held": 439,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 92.72156085046339,
+    "top_upper": 169.35899244988886,
+    "actual": 315
+   },
+   {
+    "day": 51,
+    "date": "2026-11-10",
+    "held": 439,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 90.14204763111616,
+    "top_upper": 165.9487719653598,
+    "actual": 317
+   },
+   {
+    "day": 52,
+    "date": "2026-11-11",
+    "held": 441,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 88.59052733950953,
+    "top_upper": 163.86234765255722,
+    "actual": 322
+   },
+   {
+    "day": 53,
+    "date": "2026-11-12",
+    "held": 443,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 87.11000993533382,
+    "top_upper": 161.8716852001804,
+    "actual": 320
+   },
+   {
+    "day": 54,
+    "date": "2026-11-13",
+    "held": 443,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 84.83633781659461,
+    "top_upper": 158.90900131157244,
+    "actual": 350
+   },
+   {
+    "day": 55,
+    "date": "2026-11-14",
+    "held": 445,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 83.50620551088466,
+    "top_upper": 157.1236610856926,
+    "actual": 403
+   },
+   {
+    "day": 56,
+    "date": "2026-11-15",
+    "held": 483,
+    "horizon": 27,
+    "top_model": "Power law",
+    "top_forecast": 94.5918937189485,
+    "top_upper": 170.48846361340253,
+    "actual": 365
+   },
+   {
+    "day": 57,
+    "date": "2026-11-16",
+    "held": 508,
+    "horizon": 26,
+    "top_model": "Power law",
+    "top_forecast": 99.64274062082791,
+    "top_upper": 176.6176057715508,
+    "actual": 340
+   },
+   {
+    "day": 58,
+    "date": "2026-11-17",
+    "held": 528,
+    "horizon": 25,
+    "top_model": "Power law",
+    "top_forecast": 102.03427807909063,
+    "top_upper": 180.10349841191658,
+    "actual": 320
+   },
+   {
+    "day": 59,
+    "date": "2026-11-18",
+    "held": 528,
+    "horizon": 24,
+    "top_model": "Power law",
+    "top_forecast": 95.7693363323419,
+    "top_upper": 171.28926343170056,
+    "actual": 320
+   },
+   {
+    "day": 60,
+    "date": "2026-11-19",
+    "held": 559,
+    "horizon": 23,
+    "top_model": "Power law",
+    "top_forecast": 101.7840691562864,
+    "top_upper": 181.0196461888702,
+    "actual": 289
+   },
+   {
+    "day": 61,
+    "date": "2026-11-20",
+    "held": 564,
+    "horizon": 22,
+    "top_model": "Power law",
+    "top_forecast": 97.0822432226712,
+    "top_upper": 174.48294462891982,
+    "actual": 284
+   },
+   {
+    "day": 62,
+    "date": "2026-11-21",
+    "held": 564,
+    "horizon": 21,
+    "top_model": "Power law",
+    "top_forecast": 90.65501259393261,
+    "top_upper": 165.11493919146102,
+    "actual": 284
+   },
+   {
+    "day": 63,
+    "date": "2026-11-22",
+    "held": 567,
+    "horizon": 20,
+    "top_model": "Power law",
+    "top_forecast": 85.4880030766961,
+    "top_upper": 175.83430320941744,
+    "actual": 281
+   },
+   {
+    "day": 64,
+    "date": "2026-11-23",
+    "held": 579,
+    "horizon": 19,
+    "top_model": "Power law",
+    "top_forecast": 83.22852500310593,
+    "top_upper": 171.49439036364174,
+    "actual": 269
+   },
+   {
+    "day": 65,
+    "date": "2026-11-24",
+    "held": 579,
+    "horizon": 18,
+    "top_model": "Power law",
+    "top_forecast": 77.2180186085502,
+    "top_upper": 162.74650908623266,
+    "actual": 269
+   },
+   {
+    "day": 66,
+    "date": "2026-11-25",
+    "held": 579,
+    "horizon": 17,
+    "top_model": "Power law",
+    "top_forecast": 71.45335192127516,
+    "top_upper": 154.2387862270342,
+    "actual": 269
+   },
+   {
+    "day": 67,
+    "date": "2026-11-26",
+    "held": 580,
+    "horizon": 16,
+    "top_model": "Power law",
+    "top_forecast": 66.16551337690544,
+    "top_upper": 146.22091434250322,
+    "actual": 268
+   },
+   {
+    "day": 68,
+    "date": "2026-11-27",
+    "held": 580,
+    "horizon": 15,
+    "top_model": "Power law",
+    "top_forecast": 60.82688871357918,
+    "top_upper": 138.083272813471,
+    "actual": 268
+   },
+   {
+    "day": 69,
+    "date": "2026-11-28",
+    "held": 607,
+    "horizon": 14,
+    "top_model": "Power law",
+    "top_forecast": 61.415975572523536,
+    "top_upper": 136.80148533629034,
+    "actual": 241
+   },
+   {
+    "day": 70,
+    "date": "2026-11-29",
+    "held": 607,
+    "horizon": 13,
+    "top_model": "Power law",
+    "top_forecast": 55.934642426703206,
+    "top_upper": 123.94248074717076,
+    "actual": 241
+   },
+   {
+    "day": 71,
+    "date": "2026-11-30",
+    "held": 609,
+    "horizon": 12,
+    "top_model": "Power law",
+    "top_forecast": 51.01888201562289,
+    "top_upper": 116.18013790543795,
+    "actual": 239
+   },
+   {
+    "day": 72,
+    "date": "2026-12-01",
+    "held": 609,
+    "horizon": 11,
+    "top_model": "Power law",
+    "top_forecast": 45.90347435088408,
+    "top_upper": 108.08389275194202,
+    "actual": 239
+   },
+   {
+    "day": 73,
+    "date": "2026-12-02",
+    "held": 612,
+    "horizon": 10,
+    "top_model": "Power law",
+    "top_forecast": 41.40589299596174,
+    "top_upper": 100.57018179144706,
+    "actual": 236
+   },
+   {
+    "day": 74,
+    "date": "2026-12-03",
+    "held": 644,
+    "horizon": 9,
+    "top_model": "Power law",
+    "top_forecast": 40.78664360099808,
+    "top_upper": 97.69503806890941,
+    "actual": 204
+   },
+   {
+    "day": 75,
+    "date": "2026-12-04",
+    "held": 654,
+    "horizon": 8,
+    "top_model": "Power law",
+    "top_forecast": 36.780171548413655,
+    "top_upper": 90.59064723333356,
+    "actual": 194
+   },
+   {
+    "day": 76,
+    "date": "2026-12-05",
+    "held": 671,
+    "horizon": 7,
+    "top_model": "Power law",
+    "top_forecast": 33.36646214517094,
+    "top_upper": 84.22583342350875,
+    "actual": 177
+   }
+  ],
+  "summary": {
+   "origins": 63,
+   "above_top_forecast": 42,
+   "above_every_interval": 31,
+   "below_half_top_forecast": 15,
+   "inside": 17
+  }
+ },
+ "without_ours": {
+  "rows": [
+   {
+    "day": 14,
+    "date": "2026-10-04",
+    "held": 292,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 292.58536977926445,
+    "top_upper": 326.11141870460045,
+    "actual": 116
+   },
+   {
+    "day": 15,
+    "date": "2026-10-05",
+    "held": 311,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 303.3824369064186,
+    "top_upper": 337.52147569809665,
+    "actual": 100
+   },
+   {
+    "day": 16,
+    "date": "2026-10-06",
+    "held": 341,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 341.11850611897506,
+    "top_upper": 380.9302577841748,
+    "actual": 70
+   },
+   {
+    "day": 17,
+    "date": "2026-10-07",
+    "held": 341,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 303.11036620199474,
+    "top_upper": 337.2340937651081,
+    "actual": 70
+   },
+   {
+    "day": 18,
+    "date": "2026-10-08",
+    "held": 343,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 276.4652281950705,
+    "top_upper": 309.05462556038214,
+    "actual": 69
+   },
+   {
+    "day": 19,
+    "date": "2026-10-09",
+    "held": 347,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 258.0625917617204,
+    "top_upper": 289.54867205939837,
+    "actual": 65
+   },
+   {
+    "day": 20,
+    "date": "2026-10-10",
+    "held": 347,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 235.6471881880092,
+    "top_upper": 280.95083287505395,
+    "actual": 65
+   },
+   {
+    "day": 21,
+    "date": "2026-10-11",
+    "held": 347,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 216.6512866766222,
+    "top_upper": 297.96823053371435,
+    "actual": 65
+   },
+   {
+    "day": 22,
+    "date": "2026-10-12",
+    "held": 349,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 203.19185201925032,
+    "top_upper": 283.9377688570509,
+    "actual": 67
+   },
+   {
+    "day": 23,
+    "date": "2026-10-13",
+    "held": 354,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 195.44962628456616,
+    "top_upper": 276.43900633653027,
+    "actual": 62
+   },
+   {
+    "day": 24,
+    "date": "2026-10-14",
+    "held": 354,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 182.30995942599387,
+    "top_upper": 265.9593750020258,
+    "actual": 64
+   },
+   {
+    "day": 25,
+    "date": "2026-10-15",
+    "held": 356,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 173.06714636714443,
+    "top_upper": 259.30379261828057,
+    "actual": 64
+   },
+   {
+    "day": 26,
+    "date": "2026-10-16",
+    "held": 356,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 162.63007577328185,
+    "top_upper": 253.00511837169523,
+    "actual": 64
+   },
+   {
+    "day": 27,
+    "date": "2026-10-17",
+    "held": 386,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 185.87054947306748,
+    "top_upper": 265.09309059728616,
+    "actual": 36
+   },
+   {
+    "day": 28,
+    "date": "2026-10-18",
+    "held": 386,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 175.20882201369534,
+    "top_upper": 245.50160813885006,
+    "actual": 72
+   },
+   {
+    "day": 29,
+    "date": "2026-10-19",
+    "held": 388,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 167.67073299123416,
+    "top_upper": 236.69935837925902,
+    "actual": 89
+   },
+   {
+    "day": 30,
+    "date": "2026-10-20",
+    "held": 391,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 161.80336745794932,
+    "top_upper": 230.151428244664,
+    "actual": 106
+   },
+   {
+    "day": 31,
+    "date": "2026-10-21",
+    "held": 393,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 155.5172149268965,
+    "top_upper": 223.49206280610824,
+    "actual": 104
+   },
+   {
+    "day": 32,
+    "date": "2026-10-22",
+    "held": 394,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 148.8840085354904,
+    "top_upper": 216.90663688050336,
+    "actual": 130
+   },
+   {
+    "day": 33,
+    "date": "2026-10-23",
+    "held": 394,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 141.96925288712592,
+    "top_upper": 210.55508123571354,
+    "actual": 134
+   },
+   {
+    "day": 34,
+    "date": "2026-10-24",
+    "held": 396,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 137.2323019406038,
+    "top_upper": 206.2418010202571,
+    "actual": 132
+   },
+   {
+    "day": 35,
+    "date": "2026-10-25",
+    "held": 396,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 131.3149514815032,
+    "top_upper": 216.0415388268235,
+    "actual": 134
+   },
+   {
+    "day": 36,
+    "date": "2026-10-26",
+    "held": 397,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 126.58976181781496,
+    "top_upper": 210.12441800816845,
+    "actual": 144
+   },
+   {
+    "day": 37,
+    "date": "2026-10-27",
+    "held": 397,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 121.50129399019053,
+    "top_upper": 203.93497845872548,
+    "actual": 144
+   },
+   {
+    "day": 38,
+    "date": "2026-10-28",
+    "held": 398,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 117.45656992768252,
+    "top_upper": 199.0924236894461,
+    "actual": 143
+   },
+   {
+    "day": 39,
+    "date": "2026-10-29",
+    "held": 398,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 113.03382905231584,
+    "top_upper": 193.95663885501585,
+    "actual": 144
+   },
+   {
+    "day": 40,
+    "date": "2026-10-30",
+    "held": 399,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 109.53693148376419,
+    "top_upper": 189.92244975388502,
+    "actual": 143
+   },
+   {
+    "day": 41,
+    "date": "2026-10-31",
+    "held": 403,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 108.08846207766682,
+    "top_upper": 188.04974410945806,
+    "actual": 166
+   },
+   {
+    "day": 42,
+    "date": "2026-11-01",
+    "held": 408,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 107.3236103798284,
+    "top_upper": 185.37903427845066,
+    "actual": 161
+   },
+   {
+    "day": 43,
+    "date": "2026-11-02",
+    "held": 411,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 105.43843507920229,
+    "top_upper": 182.88756550228254,
+    "actual": 160
+   },
+   {
+    "day": 44,
+    "date": "2026-11-03",
+    "held": 411,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 101.96311792390043,
+    "top_upper": 178.4336388114402,
+    "actual": 160
+   },
+   {
+    "day": 45,
+    "date": "2026-11-04",
+    "held": 411,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 98.69383585958958,
+    "top_upper": 174.3087988313336,
+    "actual": 163
+   },
+   {
+    "day": 46,
+    "date": "2026-11-05",
+    "held": 412,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 96.1398810420379,
+    "top_upper": 171.0941110920088,
+    "actual": 194
+   },
+   {
+    "day": 47,
+    "date": "2026-11-06",
+    "held": 412,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 93.21277880738447,
+    "top_upper": 167.49024940051453,
+    "actual": 204
+   },
+   {
+    "day": 48,
+    "date": "2026-11-07",
+    "held": 412,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 90.4460943422345,
+    "top_upper": 164.1278184095228,
+    "actual": 210
+   },
+   {
+    "day": 49,
+    "date": "2026-11-08",
+    "held": 412,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 87.82724629585177,
+    "top_upper": 162.3649439526315,
+    "actual": 213
+   },
+   {
+    "day": 50,
+    "date": "2026-11-09",
+    "held": 416,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 87.21886567440426,
+    "top_upper": 161.47145746885684,
+    "actual": 218
+   },
+   {
+    "day": 51,
+    "date": "2026-11-10",
+    "held": 416,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 84.80029006450678,
+    "top_upper": 158.25013393479176,
+    "actual": 220
+   },
+   {
+    "day": 52,
+    "date": "2026-11-11",
+    "held": 418,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 83.39448910101454,
+    "top_upper": 156.33909453820675,
+    "actual": 222
+   },
+   {
+    "day": 53,
+    "date": "2026-11-12",
+    "held": 420,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 82.05272339600042,
+    "top_upper": 154.51413093866708,
+    "actual": 220
+   },
+   {
+    "day": 54,
+    "date": "2026-11-13",
+    "held": 420,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 79.91714034965094,
+    "top_upper": 151.70516174473497,
+    "actual": 229
+   },
+   {
+    "day": 55,
+    "date": "2026-11-14",
+    "held": 422,
+    "horizon": 28,
+    "top_model": "Power law",
+    "top_forecast": 78.71272882014547,
+    "top_upper": 150.0671420996693,
+    "actual": 241
+   },
+   {
+    "day": 56,
+    "date": "2026-11-15",
+    "held": 458,
+    "horizon": 27,
+    "top_model": "Power law",
+    "top_forecast": 89.14524322896925,
+    "top_upper": 162.82706656371553,
+    "actual": 205
+   },
+   {
+    "day": 57,
+    "date": "2026-11-16",
+    "held": 477,
+    "horizon": 26,
+    "top_model": "Power law",
+    "top_forecast": 91.88590474537297,
+    "top_upper": 165.8581129659567,
+    "actual": 186
+   },
+   {
+    "day": 58,
+    "date": "2026-11-17",
+    "held": 497,
+    "horizon": 25,
+    "top_model": "Power law",
+    "top_forecast": 94.62434369298701,
+    "top_upper": 169.5985722260897,
+    "actual": 166
+   },
+   {
+    "day": 59,
+    "date": "2026-11-18",
+    "held": 497,
+    "horizon": 24,
+    "top_model": "Power law",
+    "top_forecast": 88.83256556087746,
+    "top_upper": 161.42935549404814,
+    "actual": 166
+   },
+   {
+    "day": 60,
+    "date": "2026-11-19",
+    "held": 524,
+    "horizon": 23,
+    "top_model": "Power law",
+    "top_forecast": 93.56858046833267,
+    "top_upper": 168.87165359795017,
+    "actual": 139
+   },
+   {
+    "day": 61,
+    "date": "2026-11-20",
+    "held": 528,
+    "horizon": 22,
+    "top_model": "Power law",
+    "top_forecast": 89.01548262631226,
+    "top_upper": 162.43981032377832,
+    "actual": 135
+   },
+   {
+    "day": 62,
+    "date": "2026-11-21",
+    "held": 528,
+    "horizon": 21,
+    "top_model": "Power law",
+    "top_forecast": 83.14533720112222,
+    "top_upper": 153.88202428267175,
+    "actual": 135
+   },
+   {
+    "day": 63,
+    "date": "2026-11-22",
+    "held": 530,
+    "horizon": 20,
+    "top_model": "Power law",
+    "top_forecast": 78.16677113036032,
+    "top_upper": 158.74086301826864,
+    "actual": 133
+   },
+   {
+    "day": 64,
+    "date": "2026-11-23",
+    "held": 541,
+    "horizon": 19,
+    "top_model": "Power law",
+    "top_forecast": 76.05538698948897,
+    "top_upper": 154.81192174729762,
+    "actual": 122
+   },
+   {
+    "day": 65,
+    "date": "2026-11-24",
+    "held": 541,
+    "horizon": 18,
+    "top_model": "Power law",
+    "top_forecast": 70.58266058980279,
+    "top_upper": 146.86939804087456,
+    "actual": 122
+   },
+   {
+    "day": 66,
+    "date": "2026-11-25",
+    "held": 541,
+    "horizon": 17,
+    "top_model": "Power law",
+    "top_forecast": 65.3309296842077,
+    "top_upper": 139.1459983742025,
+    "actual": 122
+   },
+   {
+    "day": 67,
+    "date": "2026-11-26",
+    "held": 542,
+    "horizon": 16,
+    "top_model": "Power law",
+    "top_forecast": 60.52769353240136,
+    "top_upper": 131.89327598207933,
+    "actual": 121
+   },
+   {
+    "day": 68,
+    "date": "2026-11-27",
+    "held": 542,
+    "horizon": 15,
+    "top_model": "Power law",
+    "top_forecast": 55.65777843825806,
+    "top_upper": 124.50674706424547,
+    "actual": 121
+   },
+   {
+    "day": 69,
+    "date": "2026-11-28",
+    "held": 569,
+    "horizon": 14,
+    "top_model": "Power law",
+    "top_forecast": 56.5882509426989,
+    "top_upper": 124.00280323601055,
+    "actual": 94
+   },
+   {
+    "day": 70,
+    "date": "2026-11-29",
+    "held": 569,
+    "horizon": 13,
+    "top_model": "Power law",
+    "top_forecast": 51.54819893600445,
+    "top_upper": 112.58819976660122,
+    "actual": 94
+   },
+   {
+    "day": 71,
+    "date": "2026-11-30",
+    "held": 571,
+    "horizon": 12,
+    "top_model": "Power law",
+    "top_forecast": 47.04919038282275,
+    "top_upper": 105.52937803112815,
+    "actual": 92
+   },
+   {
+    "day": 72,
+    "date": "2026-12-01",
+    "held": 571,
+    "horizon": 11,
+    "top_model": "Power law",
+    "top_forecast": 42.33967381966804,
+    "top_upper": 98.12948848437446,
+    "actual": 92
+   },
+   {
+    "day": 73,
+    "date": "2026-12-02",
+    "held": 574,
+    "horizon": 10,
+    "top_model": "Power law",
+    "top_forecast": 38.22474181830401,
+    "top_upper": 91.30833025362575,
+    "actual": 89
+   },
+   {
+    "day": 74,
+    "date": "2026-12-03",
+    "held": 606,
+    "horizon": 9,
+    "top_model": "Power law",
+    "top_forecast": 37.92353551363261,
+    "top_upper": 89.19442059089968,
+    "actual": 57
+   },
+   {
+    "day": 75,
+    "date": "2026-12-04",
+    "held": 616,
+    "horizon": 8,
+    "top_model": "Power law",
+    "top_forecast": 34.27241921104517,
+    "top_upper": 82.82048523171522,
+    "actual": 47
+   },
+   {
+    "day": 76,
+    "date": "2026-12-05",
+    "held": 622,
+    "horizon": 7,
+    "top_model": "Power law",
+    "top_forecast": 30.06401980530999,
+    "top_upper": 75.48906194940025,
+    "actual": 41
+   }
+  ],
+  "summary": {
+   "origins": 63,
+   "above_top_forecast": 42,
+   "above_every_interval": 13,
+   "below_half_top_forecast": 15,
+   "inside": 35
+  }
+ },
+ "concentration": {
+  "all": {
+   "inside": 437,
+   "total": 695,
+   "share": 0.6287769784172662,
+   "null_mean": 0.25387913669064743,
+   "null_q975": 0.27482014388489207
+  },
+  "without_ours": {
+   "inside": 310,
+   "total": 557,
+   "share": 0.5565529622980251,
+   "null_mean": 0.2869084380610412,
+   "null_q975": 0.31597845601436264
+  },
+  "without_ours_and_single_day": {
+   "inside": 291,
+   "total": 538,
+   "share": 0.5408921933085502,
+   "null_mean": 0.29139776951672863,
+   "null_q975": 0.3215613382899628
+  }
+ }
+}

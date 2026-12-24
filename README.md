@@ -20,6 +20,7 @@ and the paper cites the ngcc.dev entry for each.
 | `analysis/parse.py` | Builds `record.csv` from saved pages |
 | `analysis/analyze.py` | Computes every number of Section 8 into `out/results.json` |
 | `analysis/check.py` | Second-route recount, estimators on simulated data with known truth, sensitivity, bootstrap; writes `out/CHECK.md` |
+| `analysis/rolling.py` | Rolling-origin forecast test at every day from 4 October to 5 December, and the concentration share without our own entries; writes `out/rolling.json` and `gen/tab_rolling.tex` |
 | `analysis/figures.py` | Draws the figures of Section 8 into `analysis/fig/` |
 | `data/fetch_pages.py` | Fetches the current candidate pages from ngcc.dev |
 
@@ -29,6 +30,7 @@ and the paper cites the ngcc.dev entry for each.
 pip install numpy matplotlib
 python3 analysis/analyze.py
 python3 analysis/check.py
+python3 analysis/rolling.py
 python3 analysis/figures.py
 ```
 
